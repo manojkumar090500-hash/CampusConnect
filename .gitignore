@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Editor and agent-local files
+.vscode/
+.idea/
+.codex/
+.agents/
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
