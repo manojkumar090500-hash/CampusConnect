@@ -19,6 +19,12 @@ env/
 .env
 .env.*
 !.env.example
+!Frontend/.env.production.example
+
+# JavaScript dependencies and generated builds
+node_modules/
+Frontend/dist/
+Frontend/.vercel/
 
 # Editor and agent-local files
 .vscode/
