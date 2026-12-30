@@ -8,6 +8,8 @@ const apiConfigurationError = !API
   ? 'Set VITE_API_URL to your deployed Flask API URL in Vercel project settings.'
   : import.meta.env.PROD && !API.startsWith('https://')
     ? 'VITE_API_URL must use HTTPS in production.'
+    : /your-render-service|example\.com|<|>/.test(API.toLowerCase())
+      ? 'VITE_API_URL is still the example placeholder. Set it to the real Render service URL in Vercel and redeploy.'
     : '';
 const getInitialUser = () => localStorage.getItem('campusconnect.userId') || '';
 async function request(path, options = {}) {

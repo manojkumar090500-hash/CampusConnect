@@ -52,7 +52,7 @@ Create a Vercel project from this repository and set **Root Directory** to `Fron
 VITE_API_URL=https://<your-render-service>.onrender.com
 ```
 
-Use the exact HTTPS **onrender.com** service URL shown in the Render dashboard, without a trailing slash. `Frontend/.env.production.example` is a template only; Vercel environment variables are applied at build time, so redeploy after changing the value. Local development keeps using `http://127.0.0.1:5000` when `VITE_API_URL` is not set. Production builds reject a missing or non-HTTPS API URL instead of silently calling localhost.
+Use the exact HTTPS **onrender.com** service URL shown in the Render dashboard, without a trailing slash. `Frontend/.env.production.example` is a template only, and production builds reject that placeholder. Vercel environment variables are applied at build time, so redeploy after changing the value. Local development keeps using `http://127.0.0.1:5000` when `VITE_API_URL` is not set. Production builds reject a missing or non-HTTPS API URL instead of silently calling localhost.
 
 ### Supabase setup for safe seat management
 
